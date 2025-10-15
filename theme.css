@@ -1,0 +1,41 @@
+:root {
+  --lavender: #b4befe;
+  --text: #cdd6f4;
+  --subtext1: #bac2de;
+  --subtext0: #a6adc8;
+  --overlay2: #9399b2;
+  --overlay1: #7f849c;
+  --overlay0: #6c7086;
+  --surface2: #585b70;
+  --surface1: #45475a;
+  --surface0: #313244;
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+}
+
+
+body {
+  background-color: var(--base);
+  color: var(--text);
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  color: var(--lavender);
+}
+
+a {
+  background-color: var(--lavender);
+  color: var(--base);
+  text-decoration: none;
+  margin: 3px;
+  padding: 0;
+  border-radius: 8%;
+}
+
+a:hover {
+  text-decoration: underline;
+}

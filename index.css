@@ -1,0 +1,23 @@
+@import url('theme.css');
+
+h1 {
+    text-align: center;
+}
+
+.posts {
+    width: 70%;
+    margin: 20px auto;
+}
+
+.post {
+    background: var(--mantle);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px var(--overlay1);
+}
+
+.meta {
+    color: #777;
+    font-size: 0.9em;
+}

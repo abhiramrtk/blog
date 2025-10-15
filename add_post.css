@@ -1,0 +1,53 @@
+@import url('theme.css');
+
+body {
+  background-color: var(--base);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+form {
+  background-color: var(--surface0);
+  padding: 25px;
+  border-radius: 10px;
+  width: 60%;
+  margin: 0 auto;
+  box-shadow: 0 0 15px var(--crust);
+}
+
+h2 {
+  text-align: center;
+  color: var(--lavender);
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid var(--overlay1);
+  border-radius: 5px;
+  background-color: var(--mantle);
+  color: var(--text);
+}
+
+button {
+  background-color: var(--lavender);
+  color: var(--crust);
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--overlay1);
+}
+
+a {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--lavender);
+}

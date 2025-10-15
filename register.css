@@ -1,0 +1,52 @@
+@import url('theme.css');
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+form {
+  background-color: var(--surface0);
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 0 15px var(--crust);
+}
+
+h2 {
+  text-align: center;
+  color: var(--lavender);
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid var(--overlay0);
+  border-radius: 5px;
+  background-color: var(--mantle);
+  color: var(--text);
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--lavender);
+  color: var(--crust);
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--overlay1);
+}
+
+p {
+  text-align: center;
+  color: var(--subtext0);
+}
